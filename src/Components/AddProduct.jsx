@@ -82,7 +82,7 @@ function AddProduct() {
                             <option value="">Select Category</option>
                             <option value="Mobile">Mobile</option>
                             <option value="Laptop">Laptop</option>
-                            <option value="Audio">Audio</option>
+                            <option value="Audio">PC</option>
                             <option value="Accessories">Accessories</option>
                         </select>
 
